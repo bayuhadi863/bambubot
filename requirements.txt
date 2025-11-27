@@ -1,0 +1,6 @@
+fastapi[standard]>=0.122.0
+langchain>=1.1.0
+langchain-chroma>=1.0.0
+langchain-groq>=1.1.0
+langchain-nomic>=1.0.1
+pandas>=2.3.3

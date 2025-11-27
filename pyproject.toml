@@ -1,0 +1,19 @@
+[project]
+name = "bambubot-rag"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi[standard]>=0.122.0",
+    "langchain>=1.1.0",
+    "langchain-chroma>=1.0.0",
+    "langchain-groq>=1.1.0",
+    "langchain-nomic>=1.0.1",
+]
+
+[dependency-groups]
+dev = [
+    "ipykernel>=7.1.0",
+    "pandas>=2.3.3",
+]
